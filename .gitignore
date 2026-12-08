@@ -27,3 +27,8 @@ data/*_db/
 
 # Local progress report draft
 PROGRESS_REPORT_DRAFT.md
+
+# Additional local secrets and environment files
+*.pem
+*.key
+secrets/
